@@ -1,0 +1,45 @@
+        _,met$$$$$gg.
+     ,g$$$$$$$$$$$$$$$P.
+   ,g$$P""       """Y$$.".
+  ,$$P'              `$$$.
+',$$P       ,ggs.     `$$b:
+`d$$'     ,"'   .    $$$
+ $$P      d     ,    $$P
+ $$:      $   -    ,d$$'
+ $$;      Y._   _,d'
+ Y$$.    `.`"Y$$$$P"'
+ `$$b      "-.__
+  `Y$$b
+   `Y$$.
+     `$$b.
+       `Y$$b.
+         `"Y$b._
+             `""""[1G[16A[31Ccata@debian
+[31C-----------
+[31COS: Debian GNU/Linux 13 (trixie) aarch64
+[31CHost: QEMU Virtual Machine (virt-10.0)
+[31CKernel: Linux 6.12.118+deb13-arm64
+[31CUptime: 16 mins
+[31CPackages: 1567 (dpkg)
+[31CShell: bash 5.2.37
+[31CDisplay (QEMU Monitor): 1067x975 @ 75 Hz in 14"
+[31CDE: GNOME 48.7
+[31CWM: Mutter (Wayland)
+[31CWM Theme: Adwaita
+[31CTheme: Adwaita [GTK2/3/4]
+[31CIcons: Adwaita [GTK2/3/4]
+[31CFont: Cantarell (11pt) [GTK2/3/4]
+[31CCursor: Adwaita (24px)
+[31CTerminal: GNOME Terminal 3.56.2
+[31CTerminal Font: Monospace (11pt)
+[31CCPU: Virtualized Apple Silicon (4)
+[31CGPU: RedHat Virtio 1.0 GPU
+[31CMemory: 1.03 GiB / 11.66 GiB (9%)
+[31CSwap: 0 B / 3.31 GiB (0%)
+[31CDisk (/): 7.79 GiB / 58.48 GiB (13%) - ext4
+[31CLocal IP (enp0s1): 192.168.64.4/24
+[31CLocale: en_US.UTF-8
+[31C
+[31C[40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+[31C[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+FastQC v0.13.0
