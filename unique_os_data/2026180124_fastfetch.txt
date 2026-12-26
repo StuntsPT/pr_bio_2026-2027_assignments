@@ -1,0 +1,46 @@
+        _,met$$$$$gg.
+     ,g$$$$$$$$$$$$$$$P.
+   ,g$$P""       """Y$$.".
+  ,$$P'              `$$$.
+',$$P       ,ggs.     `$$b:
+`d$$'     ,"'   .    $$$
+ $$P      d     ,    $$P
+ $$:      $   -    ,d$$'
+ $$;      Y._   _,d'
+ Y$$.    `.`"Y$$$$P"'
+ `$$b      "-.__
+  `Y$$b
+   `Y$$.
+     `$$b.
+       `Y$$b.
+         `"Y$b._
+             `""""[1G[16A[31Cbruna@Bruna
+[31C-----------
+[31COS: Debian GNU/Linux 13 (trixie) x86_64
+[31CHost: VirtualBox (1.2)
+[31CKernel: Linux 6.12.118+deb13-amd64
+[31CUptime: 21 mins
+[31CPackages: 1622 (dpkg)
+[31CShell: bash 5.2.37
+[31CDisplay (Virtual-1): 1920x923 @ 60 Hz
+[31CDE: GNOME 48.7
+[31CWM: Mutter (Wayland)
+[31CWM Theme: Adwaita
+[31CTheme: Adwaita [GTK2/3/4]
+[31CIcons: Adwaita [GTK2/3/4]
+[31CFont: Cantarell (11pt) [GTK2/3/4]
+[31CCursor: Adwaita (24px)
+[31CTerminal: GNOME Terminal 3.56.2
+[31CTerminal Font: Monospace (11pt)
+[31CCPU: AMD Ryzen 5 7520U @ 2.79 GHz
+[31CGPU: VMware SVGA II Adapter
+[31CMemory: 773.38 MiB / 1.93 GiB (39%)
+[31CSwap: 295.22 MiB / 1.08 GiB (27%)
+[31CDisk (/): 7.61 GiB / 18.46 GiB (41%) - ext4
+[31CLocal IP (enp0s3): 10.0.2.15/24
+[31CBattery (1): 41% [Charging, AC Connected]
+[31CLocale: en_US.UTF-8
+[31C
+[31C[40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+[31C[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+FastQC v0.13.0
