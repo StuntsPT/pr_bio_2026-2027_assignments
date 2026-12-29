@@ -1,0 +1,16 @@
+>DNA sequence with ambiguities
+GTAAKTAWACATATYTCCARA
+>1st DNA sequence without ambiguities
+GTAATTAAACATATTTCCAAA
+>2nd DNA sequence without ambiguities
+GTAAGTATACATATCTCCAGA
+>3rd DNA sequence without ambiguities
+GTAATTATACATATCTCCAGA
+>Reverse of the first DNA sequence
+AAACCTTTATACAAATTAATG
+>Complementary sequence of the first DNA sequence
+CATTAATTTGTATAAAGGTTT
+>Reverse complementary sequence of the first DNA sequence
+TTTGGAAATATGTTTAATTAC
+>Aminoacid chain the first DNA sequence produces
+VIKHISK
