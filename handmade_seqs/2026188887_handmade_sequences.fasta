@@ -1,0 +1,16 @@
+>Original_DNA_sequence_with_4_ambiguities
+ATGCRYSWTTACGATCGTAAA
+>Unambiguous_sequence_1
+ATGCACGATTACGATCGTAAA
+>Unambiguous_sequence_2
+ATGCGTCTTTACGATCGTAAA
+>Unambiguous_sequence_3
+ATGCGCGTTTACGATCGTAAA
+>Reverse_sequence_1
+AAATGCTAGCATTAGCACGTA
+>Complement_sequence_1
+TACGTGCTAATGCTAGCATTT
+>Reverse_complement_sequence_1
+TTTACGATCGTAATCGTGCAT
+>Amino_acid_sequence_1_IUPAC_one_letter
+MHDYDRK
