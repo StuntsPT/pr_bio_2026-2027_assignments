@@ -1,0 +1,23 @@
+>sequence with ambiguities
+ATGCDATGCCKATTGCNTGYA
+
+>first unambiguous sequence 
+ATGCAATGCCGATTGCGTGTA
+
+>second unambiguous sequence
+ATGCGATGCCTATTGCATGCA
+
+>third unambiguous sequence 
+ATGCTATGCCGATTGCTTGTA
+
+>reversed second unambiguous sequence
+ACGTACGTTATCCGTAGCGTA
+
+>complemented second unambiguous sequence
+TACGCTACGGATAACGTACGT
+
+>reversed complemented second unambiguous sequence
+TGCATGCAATAGGCATCGCAT 
+
+>second unambiguous sequence amino-acid chain 
+MRCLLHA
