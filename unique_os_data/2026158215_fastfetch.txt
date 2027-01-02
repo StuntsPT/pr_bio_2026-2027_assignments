@@ -1,0 +1,30 @@
+vboxuser@teteswe:~$ fastfetch
+        _,met$$$$$gg.          vboxuser@teteswe
+     ,g$$$$$$$$$$$$$$$P.       ----------------
+   ,g$$P""       """Y$$.".     OS: Debian GNU/Linux 13 (trixie) x86_64
+  ,$$P'              `$$$.     Host: VirtualBox (1.2)
+',$$P       ,ggs.     `$$b:    Kernel: Linux 6.12.118+deb13-amd64
+`d$$'     ,$P"'   .    $$$     Uptime: 2 hours, 43 mins
+ $$P      d$'     ,    $$P     Packages: 1566 (dpkg)
+ $$:      $$.   -    ,d$$'     Shell: bash 5.2.37
+ $$;      Y$b._   _,d$P'       Display (Virtual-1): 1280x800 @ 60 Hz
+ Y$$.    `.`"Y$$$$P"'          DE: GNOME 48.7
+ `$$b      "-.__               WM: Mutter (Wayland)
+  `Y$$b                        WM Theme: Adwaita
+   `Y$$.                       Theme: Adwaita [GTK2/3/4]
+     `$$b.                     Icons: Adwaita [GTK2/3/4]
+       `Y$$b.                  Font: Cantarell (11pt) [GTK2/3/4]
+         `"Y$b._               Cursor: Adwaita (24px)
+             `""""             Terminal: GNOME Terminal 3.56.2
+                               Terminal Font: Monospace (11pt)
+                               CPU: AMD A6-5400K with Radeon(tm) HD Graphics (2) @ 3.59 GHz
+                               GPU: VMware SVGA II Adapter
+                               Memory: 3.76 GiB / 7.76 GiB (48%)
+                               Swap: 524.00 KiB / 1.44 GiB (0%)
+                               Disk (/): 14.00 GiB / 25.17 GiB (56%) - ext4
+                               Local IP (enp0s3): 10.0.2.15/24
+                               Locale: en_US.UTF-8
+
+                                                       
+FastQC v0.13.0
+                                                
