@@ -1,0 +1,28 @@
+                __.;=====;.__                    salvador@salvador
+            _.=+==++=++=+=+===;.                 -----------------
+             -=+++=+===+=+=+++++=_               OS: Void Linux x86_64
+        .     -=:``     `--==+=++==.             Host: VirtualBox (1.2)
+       _vi,    `            --+=++++:            Kernel: Linux 6.12.11_1
+      .uvnvi.       _._       -==+==+.           Uptime: 4 hours, 2 mins
+     .vvnvnI`    .;==|==;.     :|=||=|.          Packages: 621 (xbps)
++QmQQmpvvnv; _yYsyQQWUUQQQm #QmQ#:QQQWUVQm.      Shell: bash 5.3.0
+ -QQWQWpvvowZ?.wQQQE==<QWWQ/QWQW.QQWW(: jQWQE    Display (Virtual1): 1920x1080, 60 Hz
+  -QQQmmU'  jQQQ@+=<QWQQ)mQQQ.mQQQC+;jWQQ@'      Desktop Environment: Xfce4 4.20
+   -Q8YnI:   QWQQwgQQWV`mWQQ.jQWQQgyyWW@!        Window Manager: Xfwm4 (X11)
+     -1vvnvv.     `~+++`        ++|+++           WM Theme: Default
+      +vnvnnv,                 `-|===            Theme: Adwaita [GTK2/3/4]
+       +vnvnvns.           .      :=-            Icons: Adwaita [GTK2/3/4]
+        -Invnvvnsi..___..=sv=.     `             Font: Sans (10pt) [GTK2/3/4]
+          +Invnvnvnnnnnnnnvvnn;.                 Terminal: xfce4-terminal 1.2.0
+            ~|Invnvnvvnvvvnnv}+`                 Terminal Font: Monospace (10pt)
+               -~|{*l}*|~                        CPU: AMD Ryzen 7 2700X (6) @ 3.70 GHz
+                                                 GPU: VMware SVGA II Adapter [Integrated]
+                                                 Memory: 1.61 GiB / 5.79 GiB (28%)
+                                                 Swap: 0 B / 12.00 GiB (0%)
+                                                 Disk (/): 7.27 GiB / 46.95 GiB (15%) - ext4
+                                                 Local IP (enp0s3): 10.0.2.15/24
+                                                 Locale: pt_PT.UTF-8
+                                                 
+                                                 [40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+                                                 [100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+FastQC v0.13.0
